@@ -10,8 +10,30 @@
 		1A1A1A1A1A1A1A1A1A1A1A1C /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A1A1A1A1A1A1A1A1A1A1A1D /* SettingsView.swift */; };
 		1A1A1A1A1A1A1A1A1A1A1A1E /* SentenceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A1A1A1A1A1A1A1A1A1A1A1F /* SentenceView.swift */; };
 		5BB4116F2DE177E300712B02 /* BehaveApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BB4116E2DE177E300712B02 /* BehaveApp.swift */; };
-		5BB411712DE177F300712B02 /* Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 5BB411702DE177F300712B02 /* Info.plist */; };
+		5BB41200000000000000000A /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BB412000000000000000001 /* AppDelegate.swift */; };
+		5BB41200000000000000000B /* LoginItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BB412000000000000000002 /* LoginItem.swift */; };
+		5BB41200000000000000000C /* PromptLogic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BB412000000000000000003 /* PromptLogic.swift */; };
+		5BB41200000000000000000D /* PromptStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BB412000000000000000004 /* PromptStyle.swift */; };
+		5BB41200000000000000000E /* PromptWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BB412000000000000000005 /* PromptWindowController.swift */; };
+		5BB41200000000000000000F /* SettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BB412000000000000000006 /* SettingsStore.swift */; };
+		5BB412000000000000000010 /* UserPresence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BB412000000000000000007 /* UserPresence.swift */; };
+		5BB412000000000000000011 /* PromptLogic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BB412000000000000000003 /* PromptLogic.swift */; };
+		5BB412000000000000000012 /* PromptStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BB412000000000000000004 /* PromptStyle.swift */; };
+		5BB412000000000000000013 /* SettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BB412000000000000000006 /* SettingsStore.swift */; };
+		5BB412000000000000000014 /* PromptLogicTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BB412000000000000000008 /* PromptLogicTests.swift */; };
+		5BB412000000000000000015 /* SettingsStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BB412000000000000000009 /* SettingsStoreTests.swift */; };
+		5BB412000000000000000017 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5BB412000000000000000016 /* Assets.xcassets */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		5BB412000000000000000021 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1A1A1A1A1A1A1A1A1A1A1A2A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1A1A1A1A1A1A1A1A1A1A1A26;
+			remoteInfo = Behave;
+		};
+/* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		1A1A1A1A1A1A1A1A1A1A1A1D /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
@@ -19,10 +41,28 @@
 		1A1A1A1A1A1A1A1A1A1A1A20 /* Behave.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Behave.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		5BB4116E2DE177E300712B02 /* BehaveApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BehaveApp.swift; sourceTree = "<group>"; };
 		5BB411702DE177F300712B02 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		5BB412000000000000000001 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		5BB412000000000000000002 /* LoginItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginItem.swift; sourceTree = "<group>"; };
+		5BB412000000000000000003 /* PromptLogic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PromptLogic.swift; sourceTree = "<group>"; };
+		5BB412000000000000000004 /* PromptStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PromptStyle.swift; sourceTree = "<group>"; };
+		5BB412000000000000000005 /* PromptWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PromptWindowController.swift; sourceTree = "<group>"; };
+		5BB412000000000000000006 /* SettingsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsStore.swift; sourceTree = "<group>"; };
+		5BB412000000000000000007 /* UserPresence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserPresence.swift; sourceTree = "<group>"; };
+		5BB412000000000000000008 /* PromptLogicTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PromptLogicTests.swift; sourceTree = "<group>"; };
+		5BB412000000000000000009 /* SettingsStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsStoreTests.swift; sourceTree = "<group>"; };
+		5BB412000000000000000016 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		5BB412000000000000000019 /* BehaveTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BehaveTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		1A1A1A1A1A1A1A1A1A1A1A22 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5BB41200000000000000001B /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -36,6 +76,7 @@
 			isa = PBXGroup;
 			children = (
 				1A1A1A1A1A1A1A1A1A1A1A24 /* Behave */,
+				5BB41200000000000000001C /* BehaveTests */,
 				1A1A1A1A1A1A1A1A1A1A1A25 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -46,6 +87,14 @@
 				5BB4116E2DE177E300712B02 /* BehaveApp.swift */,
 				1A1A1A1A1A1A1A1A1A1A1A1D /* SettingsView.swift */,
 				1A1A1A1A1A1A1A1A1A1A1A1F /* SentenceView.swift */,
+				5BB412000000000000000001 /* AppDelegate.swift */,
+				5BB412000000000000000002 /* LoginItem.swift */,
+				5BB412000000000000000003 /* PromptLogic.swift */,
+				5BB412000000000000000004 /* PromptStyle.swift */,
+				5BB412000000000000000005 /* PromptWindowController.swift */,
+				5BB412000000000000000006 /* SettingsStore.swift */,
+				5BB412000000000000000007 /* UserPresence.swift */,
+				5BB412000000000000000016 /* Assets.xcassets */,
 				5BB411702DE177F300712B02 /* Info.plist */,
 			);
 			path = Behave;
@@ -55,8 +104,18 @@
 			isa = PBXGroup;
 			children = (
 				1A1A1A1A1A1A1A1A1A1A1A20 /* Behave.app */,
+				5BB412000000000000000019 /* BehaveTests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		5BB41200000000000000001C /* BehaveTests */ = {
+			isa = PBXGroup;
+			children = (
+				5BB412000000000000000008 /* PromptLogicTests.swift */,
+				5BB412000000000000000009 /* SettingsStoreTests.swift */,
+			);
+			path = BehaveTests;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -79,6 +138,23 @@
 			productReference = 1A1A1A1A1A1A1A1A1A1A1A20 /* Behave.app */;
 			productType = "com.apple.product-type.application";
 		};
+		5BB412000000000000000018 /* BehaveTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5BB41200000000000000001D /* Build configuration list for PBXNativeTarget "BehaveTests" */;
+			buildPhases = (
+				5BB41200000000000000001A /* Sources */,
+				5BB41200000000000000001B /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5BB412000000000000000020 /* PBXTargetDependency */,
+			);
+			name = BehaveTests;
+			productName = BehaveTests;
+			productReference = 5BB412000000000000000019 /* BehaveTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -90,6 +166,9 @@
 				LastUpgradeCheck = 1500;
 				TargetAttributes = {
 					1A1A1A1A1A1A1A1A1A1A1A26 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					5BB412000000000000000018 = {
 						CreatedOnToolsVersion = 15.0;
 					};
 				};
@@ -108,6 +187,7 @@
 			projectRoot = "";
 			targets = (
 				1A1A1A1A1A1A1A1A1A1A1A26 /* Behave */,
+				5BB412000000000000000018 /* BehaveTests */,
 			);
 		};
 /* End PBXProject section */
@@ -117,7 +197,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				5BB411712DE177F300712B02 /* Info.plist in Resources */,
+				5BB412000000000000000017 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -131,10 +211,37 @@
 				1A1A1A1A1A1A1A1A1A1A1A1C /* SettingsView.swift in Sources */,
 				1A1A1A1A1A1A1A1A1A1A1A1E /* SentenceView.swift in Sources */,
 				5BB4116F2DE177E300712B02 /* BehaveApp.swift in Sources */,
+				5BB41200000000000000000A /* AppDelegate.swift in Sources */,
+				5BB41200000000000000000B /* LoginItem.swift in Sources */,
+				5BB41200000000000000000C /* PromptLogic.swift in Sources */,
+				5BB41200000000000000000D /* PromptStyle.swift in Sources */,
+				5BB41200000000000000000E /* PromptWindowController.swift in Sources */,
+				5BB41200000000000000000F /* SettingsStore.swift in Sources */,
+				5BB412000000000000000010 /* UserPresence.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5BB41200000000000000001A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5BB412000000000000000011 /* PromptLogic.swift in Sources */,
+				5BB412000000000000000012 /* PromptStyle.swift in Sources */,
+				5BB412000000000000000013 /* SettingsStore.swift in Sources */,
+				5BB412000000000000000014 /* PromptLogicTests.swift in Sources */,
+				5BB412000000000000000015 /* SettingsStoreTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		5BB412000000000000000020 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1A1A1A1A1A1A1A1A1A1A1A26 /* Behave */;
+			targetProxy = 5BB412000000000000000021 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		1A1A1A1A1A1A1A1A1A1A1A2C /* Debug */ = {
@@ -259,21 +366,21 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "";
+				CURRENT_PROJECT_VERSION = 2;
+				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Behave/Info.plist;
-				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025 Andrea Carlevato. Released under the MIT License.";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.BehaveApp;
+				MARKETING_VERSION = 1.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.rea-and.Behave";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -284,23 +391,49 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "";
+				CURRENT_PROJECT_VERSION = 2;
+				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Behave/Info.plist;
-				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025 Andrea Carlevato. Released under the MIT License.";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.BehaveApp;
+				MARKETING_VERSION = 1.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.rea-and.Behave";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		5BB41200000000000000001E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.rea-and.BehaveTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		5BB41200000000000000001F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.rea-and.BehaveTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
 			};
 			name = Release;
@@ -322,6 +455,15 @@
 			buildConfigurations = (
 				1A1A1A1A1A1A1A1A1A1A1A2C /* Debug */,
 				1A1A1A1A1A1A1A1A1A1A1A2D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5BB41200000000000000001D /* Build configuration list for PBXNativeTarget "BehaveTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5BB41200000000000000001E /* Debug */,
+				5BB41200000000000000001F /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
