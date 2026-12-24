@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: macos-15
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test
+        run: >
+          xcodebuild test
+          -project BehaveApp/BehaveApp.xcodeproj
+          -scheme Behave
+          -destination 'platform=macOS'
+          -derivedDataPath build
+          CODE_SIGN_IDENTITY=-
+      - name: Build for release
+        run: >
+          xcodebuild build
+          -project BehaveApp/BehaveApp.xcodeproj
+          -scheme Behave
+          -configuration Release
+          -derivedDataPath build
+          CODE_SIGN_IDENTITY=-
